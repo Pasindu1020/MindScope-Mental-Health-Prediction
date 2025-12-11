@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+model_artifacts/
+
+# Node
+node_modules/
+dist/
+
+# Environment / OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Vite local files
+*.local
+
+# Large ZIPs
+*.zip
